@@ -30,7 +30,7 @@ Add the existing `AZ104-Blob-High-Availability.drawio` and a PNG export under `a
 | Independent blob soft-delete recovery | Not separately tested from versioning |
 
 ## Security note
-A personal resume was inadvertently uploaded and remains visible as a previous blob version. A version deletion attempt failed. The `public` container was changed to **Private**; do not re-enable anonymous read until the retained data is removed or the lab resources are securely cleaned up. Do not publish sensitive screenshots or tokens.
+A personal resume was inadvertently uploaded during testing and retained as a previous blob version. To mitigate potential exposure, the public container was changed to Private, disabling anonymous access. On December 22, 2026, the rg-public-website resource group and its storage account were deleted after validation. Azure Portal confirmed that the resource group was no longer listed. Permanent erasure from provider-managed retention systems was not independently verified.
 
 ## Lessons learned
 - Azure Owner does not inherently grant Microsoft Entra blob data-plane operations.
@@ -43,5 +43,11 @@ A personal resume was inadvertently uploaded and remains visible as a previous b
 - [X] AZ104-Blob-High-Availability.drawio (editable diagram)
 - [X] Resolve retained personal data and document cleanup.
 - [X] Record final resource status.
+
+## Resource Cleanup
+- Date: December 22, 2026
+- Resource group: rg-public-website
+- Storage account: publicwebsite2027
+- Result: Azure Portal displayed zero resource groups after deletion.
 
 *Evidence: Azure Portal screenshots and hands-on lab observations, December 2026.*
