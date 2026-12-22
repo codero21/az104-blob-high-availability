@@ -41,7 +41,7 @@ A personal resume was inadvertently uploaded and remains visible as a previous b
 ## Before publishing
 - [X] AZ104-Blob-High-Availability.drawio.png (architecture image)
 - [X] AZ104-Blob-High-Availability.drawio (editable diagram)
-- [ ] Resolve retained personal data and document cleanup.
-- [ ] Record final resource status.
+- [X] Resolve retained personal data and document cleanup.
+- [X] Record final resource status.
 
 *Evidence: Azure Portal screenshots and hands-on lab observations, December 2026.*
